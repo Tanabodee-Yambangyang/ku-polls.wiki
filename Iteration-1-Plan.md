@@ -1,0 +1,30 @@
+### Goal
+
+***
+A working prototype polls and survey application which can be create and edit the poll. And visitor can select a poll and submit vote for a choice. Also, the application can show the total votes for each choice in a poll.
+
+### Features
+
+***
+- Display a list of poll questions
+- Select a poll and submit vote for a choice
+- Add the vote from each visitor to total
+- Show total votes for each choice in a poll
+- Add or modify poll questions and choices
+
+
+### Evaluation Criteria
+
+***
+- Application can run and display a list of poll questions correctly
+- Visitors can select a poll and submit vote for a choice
+- Application can add the vote from each visitor to total correctly
+- Application can show total votes for each choice in a poll
+- The Administrator can add or modify poll questions and choices
+- All code passes the Unittest
+- Application has a good design and text is easy to read
+
+
+### Retrospective Summary
+
+***
