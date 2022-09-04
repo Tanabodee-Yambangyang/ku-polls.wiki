@@ -12,6 +12,17 @@ A working prototype polls and survey application which can be create and edit th
 - Show total votes for each choice in a poll
 - Add or modify poll questions and choices
 
+### Tasks
+
+***
+- Implement Tutorial part 1
+- Implement Tutorial part 2
+- Implement Tutorial part 3
+- Add 2 interesting polls and choice sets
+- Implement Tutorial part 4
+- Implement Tutorial part 5
+- Implement Tutorial part 6
+
 
 ### Evaluation Criteria
 
