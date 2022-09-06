@@ -39,4 +39,11 @@ A working prototype polls and survey application which can be create and edit th
 ### Retrospective Summary
 
 ***
-To be added.
+- What went right?
+>
+- What went wrong?
+>
+- What has been learned?
+>
+- How to improve in next iteration?
+>
