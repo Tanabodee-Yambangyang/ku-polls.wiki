@@ -4,4 +4,4 @@
 * [[Requirements]] 
 * [[Development Plan]]
 * [[Iteration 1 Plan]] and [Project Task Board](https://github.com/users/Tanabodee-Yambangyang/projects/4/views/2?)
-* [[Iteration 2 Plan]]
+* [[Iteration 2 Plan]] and [Project Task Board](https://github.com/users/Tanabodee-Yambangyang/projects/4/views/3)
