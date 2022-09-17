@@ -5,7 +5,11 @@ The objective of this iteration is to improve the navigation and page layout, ad
 ***
 ## Features
 
-to be added.
+- The administrator can now set the question's `end_date`.
+- The question will not accept a new vote after the `end_date`.
+- For the question whose `end_date` has passed, access to the voting page will be denied. Users who attempted to visit the voting page will be routed to the index page for the polling application.
+- Show the error message on each page when users do what is not allowed.
+- There are now 2 buttons next to the Questions on the index page of the poll. One will take you to the poll results page, while the other will take you to the voting page. For the question whose `end_date` has passed, the voting button will automatically be hidden.
 
 ***
 ## Tasks
@@ -22,7 +26,10 @@ to be added.
 ***
 ## Evaluation Criteria
 
-to be added.
+- Every unit test needs to succeed.
+- The appropriately published question must appear on the Poll's index page.
+- The vote button for each question pertaining to the can vote correctly must be visible on the poll's index page.
+- Voting on the question must be limited because the `end_date` has passed. A redirect to the poll's index page must be made for any attempt to access the voting page.
 
 ***
 ## Retrospective Summary
