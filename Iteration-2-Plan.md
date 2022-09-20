@@ -44,7 +44,7 @@ Development is delayed for two reasons: 1.Developer start working quite late 2.T
 
 ### What has been learned?
 
-I've learned a lot about Model structure. And learn a lot about implementing html file.
+I've learned a lot about Model structure. 
 
 ### What will we commit to improve in the next iteration?
 
