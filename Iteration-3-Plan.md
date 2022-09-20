@@ -31,16 +31,15 @@ Add user authentication to our application and allow each user only 1 vote per p
 
 ### What went right?
 
-To be added.
-
+The third iteration has been completed. The application can run normally. User authentication feature and other requirements has been added. 
 ### What went wrong?
 
-To be added.
+The development is delay due to the developer's carelessness. Developers must correct defects at many points.
 
 ### What has been learned?
 
-To be added.
+I learned a lot about html and how to design it.
 
 ### What will we commit to improve in the next iteration?
 
-To be added.
+Developers must be more careful and learn more to prevent errors in the work.
