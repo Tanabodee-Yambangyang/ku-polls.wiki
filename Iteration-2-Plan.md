@@ -36,16 +36,17 @@ The objective of this iteration is to improve the navigation and page layout, ad
 
 ### What went right?
 
-To be added.
+The second iteration has been completed. The application can run properly. All features and requirements have been added.
 
 ### What went wrong?
 
-To be added.
+Development is delayed for two reasons: 1.Developer start working quite late 2.The developer forgot to run the migration and later encountered this error.
 
 ### What has been learned?
 
-To be added.
+I've learned a lot about Model structure. And learn a lot about implementing html file.
 
 ### What will we commit to improve in the next iteration?
 
-To be added.
+* Start the work early.
+* Check for errors carefully.
