@@ -28,13 +28,10 @@ The objective of this iteration is to produce an app that others can install and
 ## Retrospective Summary
 
 ### What went right?
-to be added.
+The application works properly according to the requirements. Installation instructions and how to run commands have been added to Github.
 
 ### What went wrong?
-to be added.
+The developer forgot to create a directory called data, so the migration failed on the first try. The developer typed the wrong command for running the migration and it makes the job delayed.
 
 ### What has been learned?
-to be added.
-
-### What will we commit to improve in the next iteration?
-to be added.
+I've learned a lot of new useful commands and the proper ways to produce an app.
